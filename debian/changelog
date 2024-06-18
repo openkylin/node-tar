@@ -1,3 +1,9 @@
+node-tar (6.1.13+ds1+~cs7.0.5-ok1) nile; urgency=medium
+
+  * update upstream version
+
+ -- liyang <liyang01@kylinos.cn>  Tue, 18 Jun 2024 15:36:23 +0800
+
 node-tar (6.1.11+ds1+~cs6.0.6-ok1) yangtze; urgency=medium
 
   * Build for openKylin.
