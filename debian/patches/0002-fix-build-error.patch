@@ -1,0 +1,44 @@
+From: kreiserlee <liyang01@kylinos.cn>
+Date: Tue, 18 Jun 2024 16:55:36 +0800
+Subject: fix build error
+
+---
+ .gitignore | 29 -----------------------------
+ 1 file changed, 29 deletions(-)
+ delete mode 100644 .gitignore
+
+diff --git a/.gitignore b/.gitignore
+deleted file mode 100644
+index effd9b9..0000000
+--- a/.gitignore
++++ /dev/null
+@@ -1,29 +0,0 @@
+-# This file is automatically added by @npmcli/template-oss. Do not edit.
+-
+-# ignore everything in the root
+-/*
+-
+-# keep these
+-!**/.gitignore
+-!/.commitlintrc.js
+-!/.eslintrc.js
+-!/.eslintrc.local.*
+-!/.github/
+-!/.gitignore
+-!/.npmrc
+-!/.release-please-manifest.json
+-!/bin/
+-!/CHANGELOG*
+-!/CODE_OF_CONDUCT.md
+-!/docs/
+-!/index.js
+-!/lib/
+-!/LICENSE*
+-!/map.js
+-!/package.json
+-!/README*
+-!/release-please-config.json
+-!/scripts/
+-!/SECURITY.md
+-!/tap-snapshots/
+-!/test/
