@@ -1,4 +1,4 @@
-node-tar (6.1.13+ds1+~cs7.0.5-ok1) nile; urgency=medium
+node-tar (6.1.13+~cs7.0.5-ok1) nile; urgency=medium
 
   * update upstream version
 
