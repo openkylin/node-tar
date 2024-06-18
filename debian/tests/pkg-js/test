@@ -1,3 +1,4 @@
 export TAP_TIMEOUT=60
-export NODE_PATH=debian/tests/test_modules:node_modules
-tap `ls test/*.js|grep -v -f debian/tests/excluded`
+cp debian/tests/fixtures/excessively-deep.tar test/fixtures/ || true
+tap --no-cov -R dot test/*.js
+rm -f test/fixtures/excessively-deep.tar
